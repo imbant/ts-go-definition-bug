@@ -2,6 +2,8 @@
 
 Minimal reproduction for a "Go to Definition" bug in TypeScript Go Native language server.
 
+The issue is [here](https://github.com/microsoft/typescript-go/issues/2209).
+
 ## Bug Description
 
 When executing "Go to Definition" on `onDidChangeContent` in `documents!.onDidChangeContent()`:
